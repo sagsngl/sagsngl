@@ -1,6 +1,6 @@
 <!-- Header section -->
 <h1 align="center">Hi there 👋, I'm Sagar Singhal</h1>
-<h3 align="center">I'm a professional Controls Engineer at Ann Arbor, MI</h3>
+<h3 align="center">I'm a professional Controls Engineer at SWARM Biotactics, DE</h3>
 
 <!-- About me section -->
 I am currently </h4>
